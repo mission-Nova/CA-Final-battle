@@ -1,0 +1,27 @@
+CA Final AIR-1 Command Study OS — PWA Installation Package
+
+Contents:
+- index.html: your app, preserved as the PWA entry file
+- manifest.json: install metadata
+- sw.js: offline cache service worker
+- icons/: CA-themed PWA icons for Android/iPad/desktop
+- apple-touch-icon.png and favicon.ico
+
+Important:
+PWA install works only when the folder is served from HTTPS or localhost. Opening index.html directly with file:// will run the app, but the browser usually will not show the Install option.
+
+Fast local test on laptop:
+1. Unzip this folder.
+2. Open a terminal inside the folder.
+3. Run one of these:
+   - Python: python3 -m http.server 8080
+   - Node: npx serve .
+4. Open http://localhost:8080 in Chrome/Edge.
+5. Use Install / Add to Home Screen.
+
+For tablet/mobile:
+1. Upload this unzipped folder to any HTTPS host, such as Netlify, Vercel, GitHub Pages, or your own hosting.
+2. Open the HTTPS link in Chrome on Android or Safari/Chrome on iPad.
+3. Choose Add to Home Screen / Install App.
+
+Your study data remains in browser localStorage. Keep exporting backups from inside the app.
